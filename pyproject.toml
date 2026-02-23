@@ -1,0 +1,18 @@
+[project]
+name = "event-monitor"
+version = "0.1.0"
+description = "Event search-quality monitor with dashboard and email notifications"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [
+  { name = "minhu" }
+]
+
+[project.scripts]
+event-monitor = "event_monitor.main:main"
+
+[tool.black]
+line-length = 100
+target-version = ["py39"]
+

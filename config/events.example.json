@@ -1,0 +1,17 @@
+{
+  "events": [
+    {
+      "event_id": "korea-festival-2026",
+      "name": "Korea Festival 2026",
+      "query": "Korea Festival 2026 official schedule",
+      "trusted_domains": [
+        "example.com"
+      ],
+      "seed_urls": [],
+      "timezone": "Asia/Seoul",
+      "recency_days": 30,
+      "max_results": 5
+    }
+  ]
+}
+

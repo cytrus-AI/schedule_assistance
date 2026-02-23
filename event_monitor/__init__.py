@@ -1,0 +1,2 @@
+"""Event schedule monitoring package."""
+
